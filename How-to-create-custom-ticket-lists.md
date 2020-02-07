@@ -1,4 +1,4 @@
-To use Ticket Custom list you have to be using v4.6.1+ of OpenSupports.
+To create custom ticket lists you have to be using v4.6.1+ of OpenSupports.
 
 1. Open your  `index.php` file
 2. Go inside `<body>` tag
