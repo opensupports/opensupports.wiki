@@ -95,3 +95,12 @@ Upgrading from one OpenSupports version to another consists in replacing the cur
 2. Download the upgrade [zip file](https://github.com/opensupports/opensupports/releases/download/v4.6.1/opensupports_v4.6.1_update.zip)
 3. Replace the OpenSupports files in your server with the content of the zip file.
 4. Upgrade should be complete. If you had some issues, feel free to open a ticket here at github.
+
+## Upgrade v4.6.1 -> v4.7.0
+
+1. Do a database backup before upgrading for safety
+2. Download the upgrade [zip file](https://github.com/opensupports/opensupports/releases/download/v4.7.0/opensupports_v4.7.0_update.zip)
+3. Replace the OpenSupports files in your server with the content of the zip file.
+4. Go to the folder `version_upgrades/4.7.0/` and run the script with `php 4.7.0.php`
+5. After the script is done, remove the folder `version_upgrades`
+6. Upgrade should be complete. If you had some issues, feel free to open a ticket here at github.
